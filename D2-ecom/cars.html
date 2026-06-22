@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars</title>
+    <link rel="Stylesheet" href="cars.css">
+ </head>
+<body>
+ <div class="navbar">
+ <div class="logo">
+        <img src="https://t4.ftcdn.net/jpg/03/20/46/55/360_F_320465539_SSzNrjNnHnMCZ2SX5KLt0HpODDHViyn1.jpg" width="125" height="80">
+    </div>
+   <div class="delivery">
+        <h4>📍Choose the delivery location</h4>
+    </div>
+    <div class="form">
+        <form>
+            <input type="text" placeholder="Enter product name">
+            <button>Search</button>
+        </form>
+    </div>
+    <div class="cart">
+        <img src="https://cdn-icons-png.flaticon.com/128/4290/4290854.png" width="30px" height="30px">
+    </div>
+    <div class="account">
+        <h4>LOGIN/SIGNUP⬇️</h4>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="home.html">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Account</a></li>
+        </ul>
+    </nav>
+     </div>
+     <hr>
+     </div>
+     <div class="carousel">
+        <button class="arrow left-arrow" onclick="prevSlide()">&#10094;</button>
+
+        <div class="slide active">
+            <img src="https://images.hdqwalls.com/wallpapers/porsche-911-gt3-rs-2024-front-ze.jpg" height="500px" width="700px">
+            <div class="info">
+                <h2>PORSCHE 911 GT3 RS</h2>
+                <hr>
+                <h4>Engine Type: 4.0-liter, naturally aspirated, water-cooled boxer 6-cylinder</h4>
+                <h4>Max Power: 518 bhp (525 PS) @ 8,500 rpm</h4>
+                <h4>Max Torque: 465 Nm @ 6,300 rpm</h4>
+                <h4>Transmission: 7-speed Porsche Doppelkupplung (PDK)</h4>
+                <h4>Performance: 0–100 km/h in 3.2 seconds</h4>
+                <h4>Ratings : 4.3/5.0</h4>
+                <h4>Top Speed: 296 km/h</h4>
+                <h4>Price : ₹3.51 Crore (ex-showroom)</h4>
+                <button>Add To Cart</button>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="https://www.carblogindia.com/wp-content/uploads/2018/03/2018-Ferrari-812-Superfast-5.jpg" height="500px" width="700px">
+            <div class="info">
+                <h2>FERRARI 812 SUPERFAST</h2>
+                <hr>
+                <h4>Engine Type : 6.5-litre naturally-aspirated V12</h4>
+                <h4>Max Power : 789 bhp @ 8,500 rpm</h4>
+                <h4>Max Torque : 718 Nm @ 7,000 rpm</h4>
+                <h4>Performance: 0–100 km/h in 2.9 seconds</h4>
+                <h4>Ratings : 4.8/5.0</h4>
+                <h4>Price : ₹5.20 Crore (ex-showroom)</h4>
+                <button>Add To Cart</button>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2023/03_29_revuelto/cover_m.jpg" height="500px" width="700px">
+            <div class="info">
+                <h2>LAMBORGHINI REVUELTO</h2>
+                <hr>
+                <h4>Engine Type: 6.5L (6,498.5 cc) 60° V12, Naturally Aspirated (L545)</h4>
+                <h4>Max Power: 825 CV (814 hp / 607 kW) @ 9,250 rpm</h4>
+                <h4>Max Torque: 725 Nm (535 lb-ft) @ 6,750 rpm</h4>
+                <h4>Redline: 9,500 rpm</h4>
+                <h4>0 to 100 km/h: 2.5 seconds</h4>
+                <h4>Ratings : 4.7/5.0</h4>
+                <h4>Price : ₹8.89 Crore (ex-showroom)</h4>
+                <button>Add To Cart</button>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <button class="arrow right-arrow" onclick="nextSlide()">&#10095;</button>
+    </div>
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index){
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+        });
+    }
+
+    function nextSlide(){
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    function prevSlide(){
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(currentSlide);
+    }
+</script>
+</body>
+</html>

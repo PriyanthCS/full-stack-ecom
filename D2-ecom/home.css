@@ -1,0 +1,113 @@
+
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+body{
+    
+    background-color: rgb(0, 0, 0);
+    padding-top: 80px;
+}
+.delivery{
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.form{
+    margin-left: 20px;
+}
+
+.form input{
+    width: 400px;
+}
+
+.cart{
+    margin-left: 10px;
+}
+.account{
+    margin-left: 20px;
+    margin-right: 10px;
+    color: #ffffff;
+}
+nav{
+    margin-left: 20px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav ul a{
+    color: #ffffff;
+    text-decoration: none;
+}
+nav ul a :hover{
+    color: #8f2708;
+}
+.upper{
+    margin-left: 140px;
+    margin-top: 10px;
+    color: rgb(251, 251, 251);
+}
+.belowline{
+    margin-top: 10px;
+    margin-left: 650px;
+    color: #ffffff;
+}
+.ride-row{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    margin-top: 30px;
+}
+
+.bikehome, .carhome{
+    text-align: center;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.bikehome:hover{
+    transform: scale(1.1);
+}
+
+.carhome:hover{
+    transform: scale(1.1);
+}
+
+#bike, #car{
+    color: #f9f9f9;
+}
+.bikehome:hover img{
+    box-shadow: 0 0 40px rgba(143, 39, 8, 0.5);
+}
+
+.carhome:hover img{
+    box-shadow: 0 0 40px rgba(193, 181, 7, 0.5);
+}
+#bike:hover{
+
+box-shadow: 0 0 40px rgb(153, 6, 6);
+}
+#car:hover{
+
+box-shadow: 0 0 40px rgba(192, 203, 32, 0.5);
+}
+.error{
+    color: #ff4d4d;
+    font-size: 0.8em;
+    position: absolute;
+    margin-top: 45px;
+    margin-left: 20px;
+}

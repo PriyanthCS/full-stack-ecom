@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="Stylesheet" href="home.css">
+<script>
+    function goToBikes(){
+        window.location.href = "bikes.html";
+    }
+    function goToCars(){
+        window.location.href = "cars.html";
+    }
+   
+</script> 
+</head>
+<body>
+ <div class="navbar">
+ <div class="logo">
+        <img src="https://t4.ftcdn.net/jpg/03/20/46/55/360_F_320465539_SSzNrjNnHnMCZ2SX5KLt0HpODDHViyn1.jpg" width="125" height="80">
+    </div>
+   <div class="delivery">
+        <h4>📍Choose the delivery location</h4>
+    </div>
+  <div class="form">
+    <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Enter product name">
+        <button type="submit">Search</button>
+    </form>
+    <span class="error" id="searchError"></span>
+</div>
+    <div class="cart">
+        <img src="https://cdn-icons-png.flaticon.com/128/4290/4290854.png" width="30px" height="30px">
+    </div>
+    <div class="account">
+        <h4>LOGIN/SIGNUP⬇️</h4>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="home.html">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Account</a></li>
+        </ul>
+    </nav>
+     </div>
+     <hr>
+<div class="upper">
+    <h1>"<em>From the thrill of a bike to the power of a car, every journey begins with passion</em>."</h1>
+</div>
+<div class="belowline">
+<h3>Choose your Ride.</h3>    
+</div>
+<div class="ride-row">
+    <div class="bikehome" onclick="goToBikes()">
+        <img src="bike.jpeg" height="500px">
+        <h1 id="bike">BIKE</h1>
+    </div>
+    <div class="carhome" onclick="goToCars()">
+        <img id="cell" src="car.png" height="510px" width="300px">
+        <h1 id="car" >CAR</h1>
+    </div>
+</div>
+    <script> 
+    document.getElementById("searchForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const searchInput = document.getElementById("searchInput").value.trim();
+    const errorSpan = document.getElementById("searchError");
+
+    if(searchInput === ""){
+        errorSpan.textContent = "Please enter a product name to search.";
+        return;
+    }
+
+    if(searchInput.length < 2){
+        errorSpan.textContent = "Search term must be at least 2 characters.";
+        return;
+    }
+
+    errorSpan.textContent = "";
+    console.log("Searching for:", searchInput);
+     if(searchInput.includes("bike")){
+        window.location.href = "bikes.html";
+    } else if(searchInput.includes("car")){
+        window.location.href = "cars.html";
+    } else {
+        errorSpan.textContent = "No results found for \"" + searchInput + "\".";
+    }
+});
+</script>
+</body>
+</html>

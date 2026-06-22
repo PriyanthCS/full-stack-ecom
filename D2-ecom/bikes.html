@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bikes</title>
+    <link rel="Stylesheet" href="bikes.css">
+ </head>
+<body>
+ <div class="navbar">
+ <div class="logo">
+        <img src="https://t4.ftcdn.net/jpg/03/20/46/55/360_F_320465539_SSzNrjNnHnMCZ2SX5KLt0HpODDHViyn1.jpg" width="125" height="80">
+    </div>
+   <div class="delivery">
+        <h4>📍Choose the delivery location</h4>
+    </div>
+    <div class="form">
+        <form>
+            <input type="text" placeholder="Enter product name">
+            <button>Search</button>
+        </form>
+    </div>
+    <div class="cart">
+        <img src="https://cdn-icons-png.flaticon.com/128/4290/4290854.png" width="30px" height="30px">
+    </div>
+    <div class="account">
+        <h4>LOGIN/SIGNUP⬇️</h4>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="home.html">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Account</a></li>
+        </ul>
+    </nav>
+     </div>
+     <hr>
+     <div class="carousel">
+    <button class="arrow left-arrow" onclick="prevSlide()">&#10094;</button>
+
+    <div class="slide active">
+        <img src="https://wallpapercave.com/wp/wp12053461.jpg" height="500px" width="700px">
+        <div class="info">
+            <h2>KAWASAKI NINJA ZX10R</h2>
+            <hr>
+            <h4>Engine Type : Inline four cylinder</h4>
+            <h4>Displacement : 998 cc</h4>
+            <h4>Max Power : 200.21 bhp (203 PS) @ 13,200 rpm</h4>
+            <h4>Max Torque : 114.9 Nm @ 11,400 rpm</h4>
+            <h4>Final Drive : Chain drive</h4>
+            <h4>Ratings : 4.3/5.0</h4>
+            <h4>Price : ₹20.79 Lakh (ex-showroom)</h4>
+            <button>Add To Cart</button>
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="https://www.evoindia.com/h-upload/uid/D89axsTprELqnMQhZ5UpVEP0fFibCc5A.jpg" height="500px" width="700px">
+        <div class="info">
+            <h2>DUCATI PANIGALE V4R</h2>
+            <hr>
+            <h4>Engine Type : Inline four cylinder</h4>
+            <h4>Displacement : 998 cc</h4>
+            <h4>Max Power : 218 bhp (160.4 kW) at 15,500 rpm</h4>
+            <h4>Max Torque : 111.3 Nm of torque</h4>
+            <h4>Final Drive : Chain drive</h4>
+            <h4>Ratings : 4.8/5.0</h4>
+            <h4>Price : ₹84.99 Lakh (ex-showroom)</h4>
+            <button>Add To Cart</button>
+            <button>Buy Now</button>
+        </div>
+    </div>
+    <div class="slide">
+        <img src="https://wallpapercave.com/wp/wp7709776.jpg" height="500px" width="700px">
+        <div class="info">
+            <h2>BMW S1000RR</h2>
+            <hr>
+            <h4>Engine Type : Inline four cylinder</h4>
+            <h4>Displacement : 999 cc</h4>
+            <h4>Max Power : 206.5 bhp (approx. 210 HP/ 154 kW) @ 13,750 rpm</h4>
+            <h4>Max Torque : 113 Nm (83.3 lb-ft) @ 11,000 rpm </h4>
+            <h4>Final Drive : BMW ShiftCam</h4>
+            <h4>Ratings : 4.5/5.0</h4>
+            <h4>Price : ₹23.4 Lakh (ex-showroom)</h4>
+            <button>Add To Cart</button>
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <button class="arrow right-arrow" onclick="nextSlide()">&#10095;</button>
+</div>
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index){
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+        });
+    }
+
+    function nextSlide(){
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    function prevSlide(){
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(currentSlide);
+    }
+</script>
+</body>
+</html>
